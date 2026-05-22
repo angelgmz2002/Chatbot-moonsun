@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MoonSun – Paletas de Chamoy</title>
+  <meta name="description" content="MoonSun: Las paletas de chamoy más explosivas de México. Sabores mango, tamarindo, sandía y chamoy explosivo. ¡Descúbrelas!" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;900&family=Pacifico&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#inicio" class="logo">Moon<span>Sun</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#catalogo">Catálogo</a></li>
+        <li><a href="#nosotros">Nosotros</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+      <button class="burger" id="burger" aria-label="Menú">&#9776;</button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="inicio">
+    <div class="hero-particles" id="particles"></div>
+    <div class="hero-content">
+      <span class="hero-badge">🔥 Sabor explosivo garantizado</span>
+      <h1 class="hero-title">Las paletas que <span class="gradient-text">despiertan</span> tus sentidos</h1>
+      <p class="hero-subtitle">Chamoy artesanal, ingredientes naturales y el sabor más atrevido de México.</p>
+      <div class="hero-btns">
+        <a href="#catalogo" class="btn-primary">Ver Catálogo</a>
+        <a href="#nosotros" class="btn-ghost">Conócenos</a>
+      </div>
+    </div>
+    <div class="hero-image-wrap">
+      <div class="hero-glow"></div>
+      <img src="hero_paletas.png" alt="Paletas MoonSun" class="hero-img" />
+    </div>
+    <div class="hero-scroll">
+      <span></span>
+      <p>Desliza hacia abajo</p>
+    </div>
+  </section>
+
+  <!-- BANNER ANIMADO -->
+  <div class="ticker-wrap">
+    <div class="ticker">
+      <span>🥭 Mango</span><span>•</span>
+      <span>🌶️ Tamarindo</span><span>•</span>
+      <span>🍉 Sandía</span><span>•</span>
+      <span>🔥 Chamoy Explosivo</span><span>•</span>
+      <span>🥭 Mango</span><span>•</span>
+      <span>🌶️ Tamarindo</span><span>•</span>
+      <span>🍉 Sandía</span><span>•</span>
+      <span>🔥 Chamoy Explosivo</span><span>•</span>
+    </div>
+  </div>
+
+  <!-- CATÁLOGO -->
+  <section class="catalog" id="catalogo">
+    <div class="section-header">
+      <span class="section-badge">Nuestros sabores</span>
+      <h2>Catálogo <span class="gradient-text">MoonSun</span></h2>
+      <p>Cada paleta es una explosión de sabor artesanal hecha con amor y los mejores ingredientes.</p>
+    </div>
+    <div class="cards-grid">
+
+      <div class="card" data-flavor="mango">
+        <div class="card-glow mango-glow"></div>
+        <div class="card-img-wrap">
+          <img src="paleta_mango.png" alt="Paleta de Mango" class="card-img" />
+          <div class="card-badge">🥭 Favorita</div>
+        </div>
+        <div class="card-body">
+          <h3>Mango Chamoy</h3>
+          <p>Dulce mango mexicano bañado en chamoy artesanal con chile piquín. El clásico reinventado.</p>
+          <div class="card-tags">
+            <span class="tag">Dulce</span>
+            <span class="tag">Picante</span>
+            <span class="tag">Artesanal</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" data-flavor="tamarindo">
+        <div class="card-glow tamarindo-glow"></div>
+        <div class="card-img-wrap">
+          <img src="paleta_tamarindo.png" alt="Paleta de Tamarindo" class="card-img" />
+          <div class="card-badge">🌶️ Popular</div>
+        </div>
+        <div class="card-body">
+          <h3>Tamarindo Intenso</h3>
+          <p>La acidez perfecta del tamarindo con una capa de chile tajín. Intensa y adictiva desde el primer bocado.</p>
+          <div class="card-tags">
+            <span class="tag">Ácido</span>
+            <span class="tag">Picante</span>
+            <span class="tag">Intenso</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" data-flavor="sandia">
+        <div class="card-glow sandia-glow"></div>
+        <div class="card-img-wrap">
+          <img src="paleta_sandia.png" alt="Paleta de Sandía" class="card-img" />
+          <div class="card-badge">🍉 Refrescante</div>
+        </div>
+        <div class="card-body">
+          <h3>Sandía Explosiva</h3>
+          <p>Frescura de sandía natural con chamoy y chile. La combinación perfecta para los días calurosos.</p>
+          <div class="card-tags">
+            <span class="tag">Fresco</span>
+            <span class="tag">Dulce</span>
+            <span class="tag">Natural</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="card card-featured" data-flavor="chamoy">
+        <div class="card-glow chamoy-glow"></div>
+        <div class="card-img-wrap">
+          <img src="paleta_chamoy.png" alt="Paleta Chamoy Explosivo" class="card-img" />
+          <div class="card-badge hot">🔥 Edición Especial</div>
+        </div>
+        <div class="card-body">
+          <h3>Chamoy Explosivo</h3>
+          <p>Para los valientes. Doble chamoy, triple chile y un sabor que no olvidarás. ¡Solo para los más atrevidos!</p>
+          <div class="card-tags">
+            <span class="tag">🔥 Ultra Picante</span>
+            <span class="tag">Especial</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- NOSOTROS -->
+  <section class="about" id="nosotros">
+    <div class="about-bg"></div>
+    <div class="about-inner">
+      <div class="about-text">
+        <span class="section-badge">Nuestra historia</span>
+        <h2>Somos <span class="gradient-text">MoonSun</span></h2>
+        <p>Nacimos con una misión simple: llevar el sabor auténtico del chamoy mexicano a todos los rincones del país. Cada paleta es elaborada de forma artesanal, con ingredientes 100% naturales y la receta secreta de la abuela.</p>
+        <p>Creemos que un buen antojo puede cambiar el día. Por eso ponemos todo el corazón en cada paleta que hacemos.</p>
+        <a href="#contacto" class="btn-primary">Contáctanos</a>
+      </div>
+      <div class="stats-grid">
+        <div class="stat-card">
+          <span class="stat-number" data-target="5000">0</span>
+          <span class="stat-label">Clientes felices</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-number" data-target="4">0</span>
+          <span class="stat-label">Sabores únicos</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-number" data-target="3">0</span>
+          <span class="stat-label">Años de experiencia</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-number" data-target="100">0</span>
+          <span class="stat-label">% Artesanal</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER / CONTACTO -->
+  <footer class="footer" id="contacto">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="logo-big">Moon<span>Sun</span></div>
+        <p>El sabor más explosivo de México, directo a tus manos.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Instagram" class="social-icon">📸</a>
+          <a href="#" aria-label="Facebook" class="social-icon">👥</a>
+          <a href="#" aria-label="TikTok" class="social-icon">🎵</a>
+          <a href="#" aria-label="WhatsApp" class="social-icon">💬</a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h4>Navegación</h4>
+        <ul>
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#catalogo">Catálogo</a></li>
+          <li><a href="#nosotros">Nosotros</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h4>Contacto</h4>
+        <p>📍 México, CDMX</p>
+        <p>📞 +52 55 1234 5678</p>
+        <p>✉️ hola@moonsun.mx</p>
+        <p>🕐 Lun–Sáb 9am – 8pm</p>
+      </div>
+      <div class="footer-newsletter">
+        <h4>¿Quieres novedades?</h4>
+        <p>Suscríbete y recibe ofertas exclusivas 🔥</p>
+        <form class="newsletter-form" onsubmit="subscribeNewsletter(event)">
+          <input type="email" id="emailInput" placeholder="tu@correo.com" required />
+          <button type="submit">¡Suscribir!</button>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 MoonSun · Todos los derechos reservados · Hecho con 🔥 en México</p>
+    </div>
+  </footer>
+
+  <!-- TOAST -->
+  <div class="toast" id="toast"></div>
+
+  <!-- CHATBOT FLOTANTE -->
+  <button class="chat-fab" id="chatFab" aria-label="Abrir chat">
+    <span class="chat-fab-icon">💬</span>
+    <span class="chat-fab-close">✕</span>
+    <span class="chat-fab-badge" id="chatBadge">1</span>
+  </button>
+
+  <div class="chat-widget" id="chatWidget">
+    <div class="chat-header">
+      <div class="chat-header-info">
+        <div class="chat-avatar">🌙</div>
+        <div>
+          <strong>MoonSun Support</strong>
+          <span class="chat-status">● En línea</span>
+        </div>
+      </div>
+      <button class="chat-close-btn" id="chatCloseBtn" aria-label="Cerrar">✕</button>
+    </div>
+    <div class="chat-messages" id="chatMessages">
+      <div class="chat-msg bot">
+        <span>¡Hola! Bienvenido a MoonSun 🌙🍭 ¿En qué te puedo ayudar?</span>
+      </div>
+      <div class="chat-suggestions">
+        <button class="suggestion-chip" onclick="sendSuggestion('¿Qué sabores tienen?')">¿Qué sabores tienen?</button>
+        <button class="suggestion-chip" onclick="sendSuggestion('¿Cuál es su horario?')">Horario</button>
+        <button class="suggestion-chip" onclick="sendSuggestion('¿Cuánto cuestan?')">Precios</button>
+        <button class="suggestion-chip" onclick="sendSuggestion('¿Dónde están ubicados?')">Ubicación</button>
+      </div>
+    </div>
+    <div class="chat-input-area">
+      <input type="text" id="chatInput" placeholder="Escribe tu pregunta..." />
+      <button class="chat-send-btn" id="chatSendBtn" aria-label="Enviar">➤</button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
